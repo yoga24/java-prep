@@ -1,0 +1,102 @@
+# id ; lowest Java version ; + must be offered, - must not ; code. § is the cursor. Unless it starts with FULL, the code goes into
+# void m(String s, List<String> list, Map<String, Integer> map, int[] a) of a class with the members listed in CompletionTest.
+string-empty;17;+length,+substring,+isBlank,-name;s.§
+string-prefix;17;+substring,+subSequence,-length;s.sub§
+string-local;17;+toUpperCase,+toLowerCase,-trim;String t = "x";\nt.to§
+string-literal;17;+repeat;"ab".rep§
+string-chain;17;+charAt,+chars;s.trim().toLowerCase().cha§
+string-static;17;+valueOf,+format,+join,-length;String.§
+string-reversed-21;21;+splitWithDelimiters;s.splitW§
+builder;17;+append,+appendCodePoint;var b = new StringBuilder();\nb.app§
+builder-chain;17;+reverse;new StringBuilder(s).append(1).rev§
+array-length;17;+length,-size;a.§
+array-element;17;+length,+toString;String[] p = s.split(",");\np[0].§
+array-2d;17;+length;int[][] g = new int[2][2];\nint n = g[0].le§
+list-empty;17;+add,+get,+size,+stream,-push;list.§
+list-element;17;+isEmpty,+indexOf;list.get(0).i§
+list-first-21;21;+getFirst,-getLast;list.getF§
+list-new;17;+ensureCapacity;var x = new ArrayList<Integer>();\nx.ens§
+map-put;17;+put,+putAll,+putIfAbsent,-get;map.pu§
+map-value;17;+intValue,+compareTo;map.get(s).§
+map-entry;17;+getKey,+getValue,+setValue;for (var e : map.entrySet()) {\n  e.§\n}
+map-entries-static;17;+comparingByValue,+comparingByKey;Map.Entry.compar§
+map-merge;17;+merge;map.mer§
+deque;17;+push,+peek,+pollFirst;Deque<Integer> d = new ArrayDeque<>();\nd.p§
+set;17;+add,+addAll,-get;Set<Integer> q = new HashSet<>();\nq.a§
+optional;17;+orElse,+orElseGet,+orElseThrow;list.stream().findFirst().or§
+stream-start;17;+filter,+map,+flatMap,+collect;list.stream().§
+stream-after-map;17;+sum,+average,+max;list.stream().mapToInt(String::length).§
+stream-tolist;17;+toList;list.stream().filter(x -> x.isEmpty()).toL§
+lambda-expression;17;+isEmpty,+length;list.stream().filter(x -> x.§)
+lambda-in-map;17;+length,+substring;list.stream().map(x -> x.§).toList();
+lambda-second-call;17;+longValue,+compareTo;list.stream().map(x -> x.length()).filter(n -> n.§).toList();
+lambda-block;17;+toUpperCase;list.forEach(x -> {\n  x.toU§\n});
+lambda-block-local;17;+intValue,+hashCode;list.forEach(x -> {\n  Integer k = x.length();\n  k.§\n});
+lambda-comparator;17;+compareTo,+compareToIgnoreCase;list.sort((p, q) -> p.comp§);
+lambda-parameter-name;17;+word;list.forEach(word -> System.out.println(wo§));
+lambda-map-entry;17;+getValue;map.entrySet().stream().filter(e -> e.getV§);
+lambda-reduce;17;+length;list.stream().reduce("", (p, q) -> p.le§);
+collectors;17;+groupingBy,+joining,+toMap,+counting;list.stream().collect(Collectors.§);
+collectors-lambda;17;+charAt;list.stream().collect(Collectors.groupingBy(w -> w.ch§));
+method-reference;17;+length,+toUpperCase;list.stream().map(String::§).toList();
+method-reference-prefix;17;+isBlank;list.removeIf(String::isB§);
+method-reference-instance;17;+println;list.forEach(System.out::pr§);
+comparator-static;17;+comparing,+comparingInt;list.sort(Comparator.comp§);
+comparator-chain;17;+thenComparing,+reversed;Comparator.comparing(String::length).§
+local-variable;17;+total;int total = 0;\ntot§
+local-two;17;+counter,+count;int counter = 0;\nint count = 1;\nint z = cou§
+local-not-yet;17;-later;lat§\nint later = 1;
+local-out-of-block;17;-inner;{\n  int inner = 1;\n}\ninn§
+parameter;17;+list,-map;if (li§) { }
+field;17;+names;nam§
+field-this;17;+names,+count2,+helper;this.§
+method-own;17;+helper;hel§
+field-private-other;17;+secret;var o = new Other();\no.sec§
+member-other;17;+open,+label;Other o = new Other();\no.§
+record-accessor;17;+x,+y;Point p = new Point(1, 2);\np.§
+record-in-list;17;+x,+y;List<Point> ps = new ArrayList<>();\nps.get(0).§
+record-lambda;17;+x,+y;List<Point> ps = new ArrayList<>();\nps.stream().map(p -> p.§).toList();
+enum-constants;17;+RED,+GREEN,+values,+valueOf;Color.§
+enum-instance;17;+name,+ordinal;Color c = Color.RED;\nc.§
+enum-case;17;+RED,-GREEN;Color c = Color.RED;\nswitch (c) {\n  case R§\n}
+enum-case-arrow;17;+GREEN;Color c = Color.RED;\nint v = switch (c) {\n  case RED -> 1;\n  case GR§ -> 2;\n};
+type-imported;17;+ArrayList,+ArrayDeque;List<String> x = new Arr§
+type-not-imported;17;+AtomicInteger,+AtomicLong;var x = new Atom§
+type-own;17;+Point;Poi§ p = null;
+type-argument;17;+Integer;List<Inte§> x = null;
+type-local-date;17;+LocalDate;var d = LocalD§
+type-in-cast;17;+String;Object o = s;\nString t = (Stri§) o;
+type-throw;17;+IllegalArgumentException,+IllegalStateException;throw new Illeg§
+type-sequenced-21;21;+SequencedCollection;Sequenc§
+type-sequenced-absent;17;-Nonexistent;Nonexis§
+type-catch;17;+NumberFormatException;try { } catch (NumberF§ e) { }
+type-instanceof;17;+Integer;Object o = 1;\nif (o instanceof Integ§) { }
+pattern-variable;17;+isBlank;Object o = s;\nif (o instanceof String t && t.isB§) { }
+pattern-after;17;+isBlank;Object o = s;\nif (o instanceof String t) {\n  t.isB§\n}
+pattern-record-21;21;+intValue;Object o = s;\nif (o instanceof Box(Integer v)) {\n  v.int§\n}
+pattern-switch-21;21;+length;Object o = s;\nint n = switch (o) {\n  case String t -> t.len§;\n  default -> 0;\n};
+math;17;+max,+min,+floorMod;int x = Math.§
+math-nested;17;+min;int x = Math.max(1, Math.mi§);
+integer-static;17;+MAX_VALUE,+parseInt;int x = Integer.§
+system-out;17;+println,+printf;System.out.pr§
+system;17;+out,+nanoTime;System.§
+arrays;17;+sort,+stream,+toString,+fill;Arrays.§
+collections;17;+emptyList,+unmodifiableList;Collections.§
+thread;17;+start,+join;Thread t = new Thread(() -> { });\nt.§
+thread-virtual-21;21;+startVirtualThread;Thread.startV§
+executor;17;+submit,+shutdown;var pool = java.util.concurrent.Executors.newFixedThreadPool(2);\npool.§
+future-chain;17;+thenApply,+thenCombine;java.util.concurrent.CompletableFuture.supplyAsync(() -> 1).then§
+qualified-type;17;+ReentrantLock;var l = new java.util.concurrent.locks.Reen§
+generic-method;17;+size;first(List.of(list)).si§
+ternary;17;+length;int n = (s == null ? "" : s).len§
+var-loop;17;+length;for (var w : list) {\n  int n = w.len§\n}
+missing-semicolon;17;+isEmpty;list.isE§\nint z = 3;
+next-line-assignment;17;+clear;int z = 0;\nlist.cl§\nz = 3;
+open-parenthesis;17;+isEmpty;if (list.isE§
+open-call;17;+length;System.out.println(s.len§
+error-above;17;+size;int q = ;\nint r = undefined.foo();\nlist.si§
+error-below;17;+size;list.si§\nfor (int i = 0 i < 3; i++) { }
+missing-braces;17;+substring;if (s != null) {\n  s.subs§
+in-comment;17;-size,-length;// list.§
+in-string;17;-size,-length;String t = "list.§";
+import-class;17;+HashMap,+HashSet;FULLimport java.util.Hash§;\nclass Solution { }

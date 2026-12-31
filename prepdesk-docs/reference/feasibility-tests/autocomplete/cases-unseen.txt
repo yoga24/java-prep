@@ -1,0 +1,41 @@
+# Written after the service was finished, to check that it was not only fitted to cases.txt.
+nested-lambda;17;+length,+charAt;list.stream().flatMap(x -> list.stream().filter(y -> y.§)).toList();
+lambda-two-levels-outer;17;+isEmpty;list.stream().flatMap(x -> list.stream().filter(y -> x.isE§)).toList();
+chain-over-lines;17;+toList,+limit;var r = list.stream()\n    .filter(x -> x.length() > 2)\n    .map(String::trim)\n    .§
+chain-middle-line;17;+filter,+flatMap;var r = list.stream()\n    .f§\n    .toList();
+collect-grouping-result;17;+keySet,+entrySet;var g = list.stream().collect(Collectors.groupingBy(String::length));\ng.§
+collect-value;17;+size,+stream;var g = list.stream().collect(Collectors.groupingBy(String::length));\ng.get(1).s§
+toarray;17;+length;String[] t = list.toArray(new String[0]);\nint n = t.§
+compute-lambda;17;+intValue;map.computeIfPresent("a", (k, v) -> v.int§);
+compute-key;17;+length;map.computeIfAbsent("a", k -> k.le§);
+priority-comparator;17;+getValue,+getKey;var q = new PriorityQueue<Map.Entry<String, Integer>>((p, r) -> p.get§);
+return-in-lambda;17;+compareTo;list.sort((p, q) -> {\n  return p.compareT§\n});
+try-resource;17;+readLine,+lines;try (var r = new java.io.BufferedReader(new java.io.StringReader(s))) {\n  r.§\n} catch (java.io.IOException e) { }
+catch-variable;17;+getMessage,+printStackTrace,+getCause;try { helper(1); } catch (RuntimeException e) {\n  e.§\n}
+for-condition;17;+length;for (int i = 0; i < a.le§; i++) { }
+for-condition-list;17;+size;for (int i = 0; i < list.si§; i++) { }
+while-condition;17;+hasNext;var it = list.iterator();\nwhile (it.hasN§) { }
+index-inside;17;+index;int index = 0;\nint v = a[ind§];
+assignment-right;17;+helper;int v = 1;\nv = hel§;
+argument-second;17;+count2;int v = Math.max(1, cou§);
+anonymous-class;17;+length;Comparator<String> c = new Comparator<>() {\n  public int compare(String p, String q) {\n    return p.le§\n  }\n};
+string-switch;17;+length;switch (s) {\n  case "a":\n    int n = s.len§\n}
+text-block;17;-size;String t = """\n  list.§\n  """;
+after-text-block;17;+strip;String t = """\n  one\n  """;\nt.stri§
+char-quote;17;+size;char c = '"';\nlist.si§
+new-chain;17;+x;int v = new Point(1, 2).§;
+this-chain;17;+size;this.names.si§
+cast-chain;17;+length;Object o = s;\n((String) o).len§
+generic-declare;17;+HashMap;Map<String, List<Integer>> g = new HashM§<>();
+annotation;17;+Override,+FunctionalInterface;FULLclass Solution {\n  @§\n  public String toString() { return ""; }\n}
+annotation-prefix;17;+Override;FULLclass Solution {\n  @Over§\n  public String toString() { return ""; }\n}
+class-level-type;17;+List;FULLimport java.util.*;\nclass Solution {\n  private Lis§\n  int x;\n}
+parameter-type;17;+Integer;FULLclass Solution {\n  int f(Inte§ x) { return 1; }\n}
+return-type;17;+String;FULLclass Solution {\n  Stri§ f() { return null; }\n}
+extends;17;+Comparable;FULLclass Solution implements Compar§ {\n}
+static-method-context;17;+one,-two;FULLclass Solution {\n  static int one;\n  int two;\n  static void f() {\n    int v = §;\n  }\n}
+constructor;17;+value;FULLclass Solution {\n  int value;\n  Solution(int v) {\n    this.va§\n  }\n}
+enum-body;17;+ordinal;FULLenum Solution {\n  A, B;\n  int f() { return this.ord§; }\n}
+interface-generic;17;+compareTo;FULLclass Solution {\n  <T extends Comparable<T>> int f(T p, T q) { return p.comp§; }\n}
+unclosed-everything;17;+size;FULLimport java.util.*;\nclass Solution {\n  void f(List<String> l) {\n    for (var x : l) {\n      if (x.isEmpty()) {\n        l.si§
+unknown-variable;17;-length;foo.§

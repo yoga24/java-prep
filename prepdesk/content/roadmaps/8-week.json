@@ -1,0 +1,565 @@
+{
+  "id": "8-week",
+  "title": "8-week interview preparation",
+  "source": "10_Year_Interview_Preparation_8_Week_Checklist_DevOps_Updated.pdf",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "JAVA CORE + CODING",
+      "days": [
+        {
+          "day": 1,
+          "items": [
+            "OOP principles",
+            "SOLID principles",
+            "String / StringBuilder / StringBuffer",
+            "Coding: arrays"
+          ]
+        },
+        {
+          "day": 2,
+          "items": [
+            "equals() and hashCode()",
+            "Immutable classes",
+            "Java records",
+            "Coding: strings"
+          ]
+        },
+        {
+          "day": 3,
+          "items": [
+            "ArrayList vs LinkedList",
+            "HashMap internals",
+            "HashSet / TreeSet",
+            "Coding: HashMap"
+          ]
+        },
+        {
+          "day": 4,
+          "items": [
+            "Queue / Deque",
+            "PriorityQueue",
+            "Comparable vs Comparator",
+            "Coding: sorting"
+          ]
+        },
+        {
+          "day": 5,
+          "items": [
+            "Streams",
+            "map/filter/flatMap",
+            "Collectors",
+            "Coding: stream problems"
+          ]
+        },
+        {
+          "day": 6,
+          "items": [
+            "Exception handling",
+            "Generics",
+            "Optional",
+            "Coding: mixed problem"
+          ]
+        },
+        {
+          "day": 7,
+          "items": [
+            "Weekly revision",
+            "20 Java interview questions",
+            "2 coding problems",
+            "Speak: explain HashMap"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "CONCURRENCY + JVM + SPRING",
+      "days": [
+        {
+          "day": 8,
+          "items": [
+            "Thread lifecycle",
+            "Runnable / Callable",
+            "ExecutorService",
+            "Coding: thread basics"
+          ]
+        },
+        {
+          "day": 9,
+          "items": [
+            "synchronized",
+            "Lock / ReentrantLock",
+            "Atomic classes",
+            "Deadlocks"
+          ]
+        },
+        {
+          "day": 10,
+          "items": [
+            "CompletableFuture",
+            "ConcurrentHashMap",
+            "Thread pools",
+            "Coding: concurrency problem"
+          ]
+        },
+        {
+          "day": 11,
+          "items": [
+            "JVM memory",
+            "Heap vs Stack",
+            "Garbage collection basics",
+            "Memory leak scenarios"
+          ]
+        },
+        {
+          "day": 12,
+          "items": [
+            "Spring IoC / DI",
+            "Bean lifecycle",
+            "Bean scopes",
+            "Profiles/configuration"
+          ]
+        },
+        {
+          "day": 13,
+          "items": [
+            "Spring AOP",
+            "Spring MVC flow",
+            "Validation",
+            "Global exception handling"
+          ]
+        },
+        {
+          "day": 14,
+          "items": [
+            "Weekly revision",
+            "25 Java/Spring questions",
+            "2 coding problems",
+            "Mock: 30 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "SPRING BOOT + JPA + SECURITY",
+      "days": [
+        {
+          "day": 15,
+          "items": [
+            "REST API design",
+            "HTTP methods/status codes",
+            "Pagination",
+            "API versioning"
+          ]
+        },
+        {
+          "day": 16,
+          "items": [
+            "Spring Boot auto-configuration",
+            "Actuator",
+            "Configuration properties",
+            "Profiles"
+          ]
+        },
+        {
+          "day": 17,
+          "items": [
+            "JPA entity lifecycle",
+            "Lazy vs eager",
+            "N+1 problem",
+            "Fetch strategies"
+          ]
+        },
+        {
+          "day": 18,
+          "items": [
+            "Transactions",
+            "Isolation levels",
+            "Optimistic locking",
+            "Pessimistic locking"
+          ]
+        },
+        {
+          "day": 19,
+          "items": [
+            "Cascade types",
+            "orphanRemoval",
+            "Hibernate performance",
+            "Query optimization"
+          ]
+        },
+        {
+          "day": 20,
+          "items": [
+            "JWT",
+            "OAuth2/OIDC concepts",
+            "Authentication vs authorization",
+            "API security"
+          ]
+        },
+        {
+          "day": 21,
+          "items": [
+            "Spring Boot revision",
+            "30 interview questions",
+            "Explain one API end-to-end",
+            "Mock interview"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "MICROSERVICES + REDIS + RABBITMQ",
+      "days": [
+        {
+          "day": 22,
+          "items": [
+            "Microservices vs monolith",
+            "Service boundaries",
+            "API Gateway",
+            "Service discovery"
+          ]
+        },
+        {
+          "day": 23,
+          "items": [
+            "Timeouts",
+            "Retries",
+            "Circuit breaker",
+            "Bulkhead pattern"
+          ]
+        },
+        {
+          "day": 24,
+          "items": [
+            "Synchronous vs async",
+            "RabbitMQ concepts",
+            "Consumer failure",
+            "DLQ/retry"
+          ]
+        },
+        {
+          "day": 25,
+          "items": [
+            "Idempotency",
+            "Eventual consistency",
+            "Saga pattern",
+            "Distributed transactions"
+          ]
+        },
+        {
+          "day": 26,
+          "items": [
+            "Redis basics",
+            "Cache-aside",
+            "TTL",
+            "Cache invalidation"
+          ]
+        },
+        {
+          "day": 27,
+          "items": [
+            "Distributed locking",
+            "ShedLock concepts",
+            "Rate limiting",
+            "Production failure scenarios"
+          ]
+        },
+        {
+          "day": 28,
+          "items": [
+            "Microservices revision",
+            "Architecture drawing",
+            "Production incident explanation",
+            "Mock interview"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "SQL + DATABASE + PERFORMANCE",
+      "days": [
+        {
+          "day": 29,
+          "items": [
+            "INNER/LEFT/RIGHT joins",
+            "Subqueries",
+            "CTE",
+            "GROUP BY/HAVING"
+          ]
+        },
+        {
+          "day": 30,
+          "items": [
+            "Window functions",
+            "ROW_NUMBER",
+            "RANK/DENSE_RANK",
+            "Complex SQL practice"
+          ]
+        },
+        {
+          "day": 31,
+          "items": [
+            "Indexes",
+            "Composite indexes",
+            "Selectivity",
+            "Covering indexes"
+          ]
+        },
+        {
+          "day": 32,
+          "items": [
+            "EXPLAIN plan",
+            "Slow query diagnosis",
+            "Query optimization",
+            "Pagination performance"
+          ]
+        },
+        {
+          "day": 33,
+          "items": [
+            "Transactions",
+            "Isolation levels",
+            "Deadlocks",
+            "Locks"
+          ]
+        },
+        {
+          "day": 34,
+          "items": [
+            "MySQL vs PostgreSQL",
+            "Migration issues",
+            "Connection pools",
+            "HikariCP"
+          ]
+        },
+        {
+          "day": 35,
+          "items": [
+            "SQL mock",
+            "5 SQL problems",
+            "DB architecture explanation",
+            "Performance troubleshooting mock"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "DOCKER + KUBERNETES + JENKINS + CI/CD",
+      "days": [
+        {
+          "day": 36,
+          "items": [
+            "Docker architecture",
+            "Image vs container",
+            "Dockerfile",
+            "Docker build/run commands"
+          ]
+        },
+        {
+          "day": 37,
+          "items": [
+            "Multi-stage Docker builds",
+            "Docker Compose",
+            "Volumes",
+            "Networks",
+            "Environment variables"
+          ]
+        },
+        {
+          "day": 38,
+          "items": [
+            "Docker image optimization",
+            "Health checks",
+            "Logs/debugging",
+            "CPU/memory limits",
+            "Production best practices"
+          ]
+        },
+        {
+          "day": 39,
+          "items": [
+            "Kubernetes Pod",
+            "Deployment",
+            "ReplicaSet",
+            "Service",
+            "Namespace"
+          ]
+        },
+        {
+          "day": 40,
+          "items": [
+            "ConfigMap",
+            "Secret",
+            "Ingress",
+            "Labels/selectors",
+            "Liveness/readiness probes"
+          ]
+        },
+        {
+          "day": 41,
+          "items": [
+            "Resource requests/limits",
+            "HPA",
+            "Rolling deployment",
+            "Rollback",
+            "Persistent volumes"
+          ]
+        },
+        {
+          "day": 42,
+          "items": [
+            "Jenkins pipeline/Jenkinsfile",
+            "Git → build → test → scan → Docker → registry → K8s",
+            "Credentials/secrets",
+            "CI/CD failure troubleshooting"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "title": "PRODUCTION DEPLOYMENT + PROJECT + BEHAVIORAL",
+      "days": [
+        {
+          "day": 43,
+          "items": [
+            "Production deployment flow",
+            "Git → Jenkins → Docker → Kubernetes",
+            "Environment promotion",
+            "Approval gates"
+          ]
+        },
+        {
+          "day": 44,
+          "items": [
+            "Production deployment failure",
+            "Pod troubleshooting",
+            "CrashLoopBackOff",
+            "ImagePullBackOff"
+          ]
+        },
+        {
+          "day": 45,
+          "items": [
+            "API unavailable after deployment",
+            "Service/Ingress troubleshooting",
+            "Readiness failures",
+            "Rollback"
+          ]
+        },
+        {
+          "day": 46,
+          "items": [
+            "High CPU/memory",
+            "OOMKilled",
+            "Thread/connection pool issues",
+            "Logs + metrics investigation"
+          ]
+        },
+        {
+          "day": 47,
+          "items": [
+            "Current project architecture",
+            "Explain request flow",
+            "Explain database flow",
+            "Explain deployment"
+          ]
+        },
+        {
+          "day": 48,
+          "items": [
+            "Spring Boot migration story",
+            "DB migration story",
+            "Microservice migration",
+            "Challenges/trade-offs"
+          ]
+        },
+        {
+          "day": 49,
+          "items": [
+            "Production incident STAR story",
+            "Performance story",
+            "Conflict/leadership story",
+            "Why change company?"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "title": "SYSTEM DESIGN + ANGULAR + PYTHON + MOCKS",
+      "days": [
+        {
+          "day": 50,
+          "items": [
+            "System design framework",
+            "Requirements",
+            "Capacity estimation",
+            "API/data design"
+          ]
+        },
+        {
+          "day": 51,
+          "items": [
+            "Design URL shortener",
+            "Database choice",
+            "Caching",
+            "Scaling"
+          ]
+        },
+        {
+          "day": 52,
+          "items": [
+            "Design notification service",
+            "Queue",
+            "Retry/DLQ",
+            "Failure handling"
+          ]
+        },
+        {
+          "day": 53,
+          "items": [
+            "Angular components",
+            "RxJS",
+            "Reactive forms",
+            "HTTP interceptors",
+            "Performance"
+          ]
+        },
+        {
+          "day": 54,
+          "items": [
+            "Python data structures",
+            "Decorators/generators",
+            "FastAPI basics",
+            "Automation script"
+          ]
+        },
+        {
+          "day": 55,
+          "items": [
+            "Full technical mock",
+            "Docker/Kubernetes/Jenkins mock",
+            "System design mock",
+            "Review weak areas"
+          ]
+        },
+        {
+          "day": 56,
+          "items": [
+            "Manager/behavioral mock",
+            "Final revision",
+            "Project deep dive",
+            "Interview-ready check"
+          ]
+        }
+      ]
+    }
+  ]
+}

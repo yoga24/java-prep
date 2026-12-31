@@ -1,0 +1,63 @@
+[
+  {"day": "1", "label": "Day 1", "items": [
+    {"id": "1.1", "text": "OOP principles", "link": "/topic/oop-principles", "done": "oop-principles"},
+    {"id": "1.2", "text": "SOLID principles", "link": "/topic/solid-principles", "done": "solid-principles"},
+    {"id": "1.3", "text": "String / StringBuilder / StringBuffer", "link": "/topic/string-stringbuilder-stringbuffer", "done": "string-stringbuilder-stringbuffer"},
+    {"id": "1.4", "text": "Coding: arrays", "link": "/topic/arrays-and-string-programming", "done": "arrays-and-string-programming"}]},
+  {"day": "2", "label": "Day 2", "items": [
+    {"id": "2.1", "text": "equals() and hashCode()", "link": "/topic/equals-and-hashcode", "done": "equals-and-hashcode"},
+    {"id": "2.2", "text": "Immutable classes", "link": "/topic/immutable-classes", "done": "immutable-classes"},
+    {"id": "2.3", "text": "Java records", "link": "/topic/java-records", "done": "java-records"},
+    {"id": "2.4", "text": "Coding: strings", "link": "/topic/arrays-and-string-programming/questions?type=coding"}]},
+  {"day": "3", "label": "Day 3", "items": [
+    {"id": "3.1", "text": "ArrayList vs LinkedList", "link": "/topic/arraylist-vs-linkedlist", "done": "arraylist-vs-linkedlist"},
+    {"id": "3.2", "text": "HashMap internals", "link": "/topic/hashmap-internals", "done": "hashmap-internals"},
+    {"id": "3.3", "text": "HashSet / TreeSet", "link": "/topic/hashset-vs-treeset", "done": "hashset-vs-treeset"},
+    {"id": "3.4", "text": "Coding: HashMap", "link": "/topic/hashmap-internals/questions?type=coding"}]},
+  {"day": "4", "label": "Day 4", "items": [
+    {"id": "4.1", "text": "Queue / Deque", "link": "/topic/queue-and-deque", "done": "queue-and-deque"},
+    {"id": "4.2", "text": "PriorityQueue", "link": "/topic/priorityqueue", "done": "priorityqueue"},
+    {"id": "4.3", "text": "Comparable vs Comparator", "link": "/topic/comparable-vs-comparator", "done": "comparable-vs-comparator"},
+    {"id": "4.4", "text": "Coding: sorting", "link": "/topic/comparable-vs-comparator/questions?type=coding"}]},
+  {"day": "5", "label": "Day 5", "items": [
+    {"id": "5.1", "text": "Streams", "link": "/topic/streams-and-collectors", "done": "streams-and-collectors"},
+    {"id": "5.2", "text": "map/filter/flatMap", "link": "/topic/streams-and-collectors", "done": "streams-and-collectors"},
+    {"id": "5.3", "text": "Collectors", "link": "/topic/streams-and-collectors", "done": "streams-and-collectors"},
+    {"id": "5.4", "text": "Coding: stream problems", "link": "/topic/streams-and-collectors/questions?type=coding"}]},
+  {"day": "6", "label": "Day 6", "items": [
+    {"id": "6.1", "text": "Exception handling", "link": "/topic/exception-handling", "done": "exception-handling"},
+    {"id": "6.2", "text": "Generics", "link": "/topic/generics", "done": "generics"},
+    {"id": "6.3", "text": "Optional", "link": "/topic/optional", "done": "optional"},
+    {"id": "6.4", "text": "Coding: mixed problem", "link": "/practice?days=1-6&type=coding&n=1&go=1"}]},
+  {"day": "7", "label": "Day 7", "items": [
+    {"id": "7.1", "text": "Weekly revision", "link": "/questions?days=1-6&set=revision"},
+    {"id": "7.2", "text": "20 Java interview questions", "link": "/practice?days=1-6&n=20&go=1"},
+    {"id": "7.3", "text": "2 coding problems", "link": "/practice?days=1-6&type=coding&n=2&go=1"},
+    {"id": "7.4", "text": "Speak: explain HashMap", "link": "/topic/hashmap-internals/questions?q=how-it-works"}]},
+  {"day": "8", "label": "Day 8", "items": [
+    {"id": "8.1", "text": "Thread lifecycle", "link": "/topic/threads-and-executors", "done": "threads-and-executors"},
+    {"id": "8.2", "text": "Runnable / Callable", "link": "/topic/threads-and-executors", "done": "threads-and-executors"},
+    {"id": "8.3", "text": "ExecutorService", "link": "/topic/threads-and-executors", "done": "threads-and-executors"},
+    {"id": "8.4", "text": "Coding: thread basics", "link": "/topic/threads-and-executors/questions?type=coding"}]},
+  {"day": "9", "label": "Day 9", "items": [
+    {"id": "9.1", "text": "synchronized", "link": "/topic/locks-atomics-deadlocks", "done": "locks-atomics-deadlocks"},
+    {"id": "9.2", "text": "Lock / ReentrantLock", "link": "/topic/locks-atomics-deadlocks", "done": "locks-atomics-deadlocks"},
+    {"id": "9.3", "text": "Atomic classes", "link": "/topic/locks-atomics-deadlocks", "done": "locks-atomics-deadlocks"},
+    {"id": "9.4", "text": "Deadlocks", "link": "/topic/locks-atomics-deadlocks", "done": "locks-atomics-deadlocks"}]},
+  {"day": "10", "label": "Day 10", "items": [
+    {"id": "10.1", "text": "CompletableFuture", "link": "/topic/async-and-thread-pools", "done": "async-and-thread-pools"},
+    {"id": "10.2", "text": "ConcurrentHashMap", "link": "/topic/async-and-thread-pools", "done": "async-and-thread-pools"},
+    {"id": "10.3", "text": "Thread pools", "link": "/topic/async-and-thread-pools", "done": "async-and-thread-pools"},
+    {"id": "10.4", "text": "Coding: concurrency problem", "link": "/topic/async-and-thread-pools/questions?type=coding"}]},
+  {"day": "11", "label": "Day 11", "items": [
+    {"id": "11.1", "text": "JVM memory", "link": "/topic/jvm-internals", "done": "jvm-internals"},
+    {"id": "11.2", "text": "Heap vs Stack", "link": "/topic/jvm-internals", "done": "jvm-internals"},
+    {"id": "11.3", "text": "Garbage collection basics", "link": "/topic/jvm-internals", "done": "jvm-internals"},
+    {"id": "11.4", "text": "Memory leak scenarios", "link": "/topic/jvm-internals/questions?type=scenario"}]},
+  {"day": "X1", "label": "Extra 1", "added": true, "items": [
+    {"id": "x1.1", "text": "Design patterns", "link": "/topic/design-patterns", "done": "design-patterns"},
+    {"id": "x1.2", "text": "Coding: apply a pattern", "link": "/topic/design-patterns/questions?type=coding"}]},
+  {"day": "X2", "label": "Extra 2", "added": true, "items": [
+    {"id": "x2.1", "text": "Modern Java features", "link": "/topic/modern-java-features", "done": "modern-java-features"},
+    {"id": "x2.2", "text": "Final revision of all marked questions", "link": "/questions?set=revision"}]}
+]

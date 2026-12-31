@@ -1,0 +1,17 @@
+id: shortest-repeat-gap
+version: 1
+title: Shortest repeat gap
+difficulty: medium
+category: HashMap and HashSet
+roadmapDay: 3
+method: shortestGap
+starter: |
+  class Solution {
+      int shortestGap(int[] customers) {
+          return -1;
+      }
+  }
+hints:
+  - For each order, which earlier order of the same customer is the only one that matters?
+  - A map can remember one position for each customer. Decide which position to keep.
+  - Update the position on every order, not only the first time.

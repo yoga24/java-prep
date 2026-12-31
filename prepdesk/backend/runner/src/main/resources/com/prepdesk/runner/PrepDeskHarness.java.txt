@@ -1,0 +1,104 @@
+import java.io.*;
+import java.lang.reflect.*;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+
+/** Runs inside the sandbox. It receives inputs only: expected answers never leave the runner. */
+final class PrepDeskHarness {
+    private static final int KEEP = 2000;
+    private static int printed;
+
+    public static void main(String[] args) throws Exception {
+        PrintStream results = System.out;
+        BufferedReader in = new BufferedReader(new InputStreamReader(System.in, StandardCharsets.UTF_8));
+        String key = in.readLine();
+        int limit = Integer.parseInt(args[1]);
+        for (String line; (line = in.readLine()) != null; ) {
+            ByteArrayOutputStream kept = new ByteArrayOutputStream();
+            System.setOut(new PrintStream(new OutputStream() {
+                @Override public synchronized void write(int b) {
+                    if (++printed > limit) {
+                        results.println(key + "\tLIMIT\t\t");
+                        results.flush();
+                        Runtime.getRuntime().halt(0);
+                    }
+                    if (kept.size() < KEEP) kept.write(b);
+                }
+            }, true));
+            String state;
+            String value;
+            try {
+                value = write(call(args[0], line));
+                state = "OK";
+            } catch (InvocationTargetException e) {
+                state = e.getCause() instanceof OutOfMemoryError ? "MEMORY" : "ERROR";
+                value = describe(e.getCause());
+            } catch (Setup e) {
+                state = "SETUP";
+                value = e.getMessage();
+            }
+            System.out.flush();
+            Base64.Encoder b64 = Base64.getEncoder();
+            results.println(key + "\t" + state + "\t" + b64.encodeToString(value.getBytes(StandardCharsets.UTF_8))
+                    + "\t" + b64.encodeToString(kept.toByteArray()));
+            results.flush();
+        }
+        // Ends the process even if the learner's code left threads running.
+        Runtime.getRuntime().halt(0);
+    }
+
+    private static Object call(String name, String line) throws Exception {
+        String[] raw = line.split(" ; ");
+        for (Method m : Solution.class.getDeclaredMethods()) {
+            if (!m.getName().equals(name) || m.isSynthetic() || m.getParameterCount() != raw.length) continue;
+            Object[] values = new Object[raw.length];
+            for (int i = 0; i < raw.length; i++) values[i] = read(m.getParameterTypes()[i], raw[i].trim());
+            m.setAccessible(true);
+            Object target = null;
+            if (!Modifier.isStatic(m.getModifiers())) {
+                Constructor<?> c;
+                try {
+                    c = Solution.class.getDeclaredConstructor();
+                } catch (NoSuchMethodException e) {
+                    throw new Setup("Solution needs a constructor without parameters");
+                }
+                c.setAccessible(true);
+                target = c.newInstance();
+            }
+            return m.invoke(target, values);
+        }
+        throw new Setup("Solution needs a method " + name + " with " + raw.length + " parameter(s)");
+    }
+
+    private static Object read(Class<?> type, String s) throws Setup {
+        if (type == int.class) return Integer.parseInt(s);
+        if (type == String.class) return s.substring(1, s.length() - 1);
+        if (type == int[].class) {
+            String body = s.substring(1, s.length() - 1).trim();
+            if (body.isEmpty()) return new int[0];
+            String[] parts = body.split(",");
+            int[] out = new int[parts.length];
+            for (int i = 0; i < out.length; i++) out[i] = Integer.parseInt(parts[i].trim());
+            return out;
+        }
+        throw new Setup("Parameter type " + type.getSimpleName() + " is not supported. Keep the given signature");
+    }
+
+    private static String write(Object o) {
+        if (o instanceof int[]) return Arrays.toString((int[]) o);
+        if (o instanceof String) return "\"" + o + "\"";
+        return String.valueOf(o);
+    }
+
+    private static String describe(Throwable t) {
+        StringBuilder s = new StringBuilder(t.getClass().getSimpleName());
+        if (t.getMessage() != null) s.append(": ").append(t.getMessage());
+        for (StackTraceElement e : t.getStackTrace())
+            if ("Solution.java".equals(e.getFileName())) return s + " (line " + e.getLineNumber() + ")";
+        return s.toString();
+    }
+
+    private static final class Setup extends Exception {
+        Setup(String message) { super(message); }
+    }
+}
